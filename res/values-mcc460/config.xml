@@ -28,4 +28,15 @@
     <string-array name="default_captive_portal_fallback_urls" translatable="false">
         <item>http://www.googleapis.cn/generate_204</item>
     </string-array>
+
+    <!--[BUG]-Modify-Begin by shaopan.tang FPS-1625 Statusbar show exclamation mark when CU roaming -->
+    <string-array name="config_captive_portal_http_urls" translatable="false">
+        <item>http://connectivitycheck.gstatic.cn/generate_204</item>
+        <item>http://conn-service-eu-04.allawnos.com/generate204</item>
+    </string-array>
+    <string-array name="config_captive_portal_https_urls" translatable="false">
+        <item>https://connectivitycheck.gstatic.cn/generate_204</item>
+        <item>https://conn-service-eu-05.allawnos.com/generate204</item>
+    </string-array>
+    <!--[BUG]-Modify-End by shaopan.tang -->
 </resources>
